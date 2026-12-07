@@ -17,6 +17,7 @@
   "El physics asset del rehén es escaso (pocos cuerpos, cápsulas gruesas, sin antebrazos): a veces da posturas raras y su codo mide 0.",
   "No se probó en multijugador; la muerte se resuelve en el servidor como antes.",
   "La técnica 4 del video (ragdoll activo con equilibrio propio y \"fatal nudges\") no está hecha.",
-  "En gravedad cero la columna mejorada nunca llega al umbral de reposo: va derivando hacia la postura neutra."
+  "En gravedad cero la columna mejorada nunca llega al umbral de reposo: va derivando hacia la postura neutra.",
+  "Los videos son dos tomas distintas (actual y mejorado): el giro aleatorio de extremidades y pequeñas diferencias de tiempo hacen que no sean idénticas fuera del ajuste del ragdoll."
  ]
 }

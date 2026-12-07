@@ -5,7 +5,7 @@
   "description": "Muerte sin impacto: el personaje cae desde la postura de reposo.",
   "video": "media/collapse.mp4",
   "poster": "media/collapse.jpg",
-  "note": "Tiempo real. Izquierda: ragdoll actual. Derecha: ragdoll mejorado. Mismos cinco personajes en ambas columnas."
+  "note": "Tiempo real. Arriba: ragdoll actual. Abajo: ragdoll mejorado. Son dos tomas seguidas del mismo escenario con la cámara cerca de cada columna; los mismos cinco personajes en ambas."
  },
  {
   "id": "collapse-slow",
@@ -13,7 +13,7 @@
   "description": "El mismo colapso en cámara lenta.",
   "video": "media/collapse-slow.mp4",
   "poster": "media/collapse-slow.jpg",
-  "note": "Cámara lenta (dilatación de tiempo 0,25). Sin métricas propias."
+  "note": "Cámara lenta (dilatación de tiempo 0,25). Sin métricas propias. Arriba: ragdoll actual. Abajo: ragdoll mejorado. Son dos tomas seguidas del mismo escenario con la cámara cerca de cada columna; los mismos cinco personajes en ambas."
  },
  {
   "id": "bullet-head",
@@ -21,7 +21,7 @@
   "description": "Impacto de bala de frente en la cabeza (3000 kg·cm/s).",
   "video": "media/bullet-head.mp4",
   "poster": "media/bullet-head.jpg",
-  "note": "Tiempo real. Izquierda: ragdoll actual. Derecha: ragdoll mejorado. Mismos cinco personajes en ambas columnas."
+  "note": "Tiempo real. Arriba: ragdoll actual. Abajo: ragdoll mejorado. Son dos tomas seguidas del mismo escenario con la cámara cerca de cada columna; los mismos cinco personajes en ambas."
  },
  {
   "id": "bullet-shoulder",
@@ -29,7 +29,7 @@
   "description": "Impacto de bala de frente en el brazo derecho.",
   "video": "media/bullet-shoulder.mp4",
   "poster": "media/bullet-shoulder.jpg",
-  "note": "Tiempo real. Izquierda: ragdoll actual. Derecha: ragdoll mejorado. Mismos cinco personajes en ambas columnas."
+  "note": "Tiempo real. Arriba: ragdoll actual. Abajo: ragdoll mejorado. Son dos tomas seguidas del mismo escenario con la cámara cerca de cada columna; los mismos cinco personajes en ambas."
  },
  {
   "id": "bullet-knee",
@@ -37,7 +37,7 @@
   "description": "Impacto de bala de frente en la pantorrilla izquierda.",
   "video": "media/bullet-knee.mp4",
   "poster": "media/bullet-knee.jpg",
-  "note": "Tiempo real. Izquierda: ragdoll actual. Derecha: ragdoll mejorado. Mismos cinco personajes en ambas columnas."
+  "note": "Tiempo real. Arriba: ragdoll actual. Abajo: ragdoll mejorado. Son dos tomas seguidas del mismo escenario con la cámara cerca de cada columna; los mismos cinco personajes en ambas."
  },
  {
   "id": "bullet-back",
@@ -45,7 +45,7 @@
   "description": "Impacto de bala por la espalda, a la altura de la columna.",
   "video": "media/bullet-back.mp4",
   "poster": "media/bullet-back.jpg",
-  "note": "Tiempo real. Izquierda: ragdoll actual. Derecha: ragdoll mejorado. Mismos cinco personajes en ambas columnas."
+  "note": "Tiempo real. Arriba: ragdoll actual. Abajo: ragdoll mejorado. Son dos tomas seguidas del mismo escenario con la cámara cerca de cada columna; los mismos cinco personajes en ambas."
  },
  {
   "id": "explosion",
@@ -53,7 +53,7 @@
   "description": "Onda expansiva de frente y algo hacia arriba (15000 kg·cm/s).",
   "video": "media/explosion.mp4",
   "poster": "media/explosion.jpg",
-  "note": "Tiempo real. Izquierda: ragdoll actual. Derecha: ragdoll mejorado. Mismos cinco personajes en ambas columnas."
+  "note": "Tiempo real. Arriba: ragdoll actual. Abajo: ragdoll mejorado. Son dos tomas seguidas del mismo escenario con la cámara cerca de cada columna; los mismos cinco personajes en ambas."
  },
  {
   "id": "explosion-slow",
@@ -61,7 +61,7 @@
   "description": "La misma explosión en cámara lenta.",
   "video": "media/explosion-slow.mp4",
   "poster": "media/explosion-slow.jpg",
-  "note": "Cámara lenta (dilatación de tiempo 0,25). Sin métricas propias."
+  "note": "Cámara lenta (dilatación de tiempo 0,25). Sin métricas propias. Arriba: ragdoll actual. Abajo: ragdoll mejorado. Son dos tomas seguidas del mismo escenario con la cámara cerca de cada columna; los mismos cinco personajes en ambas."
  },
  {
   "id": "stairs",
@@ -69,7 +69,7 @@
   "description": "Empujón en la espalda en lo alto de una escalera.",
   "video": "media/stairs.mp4",
   "poster": "media/stairs.jpg",
-  "note": "Tiempo real. Izquierda: ragdoll actual. Derecha: ragdoll mejorado. Mismos cinco personajes en ambas columnas."
+  "note": "Tiempo real, una sola toma: izquierda ragdoll actual, derecha mejorado (los cuerpos bajan demasiado para el formato de dos franjas)."
  },
  {
   "id": "zero-gravity",
@@ -77,6 +77,6 @@
   "description": "Sin gravedad, para ver la postura neutra a la que tiende cada versión (tensión x10 solo aquí).",
   "video": "media/zero-gravity.mp4",
   "poster": "media/zero-gravity.jpg",
-  "note": "Tiempo real. Izquierda: ragdoll actual. Derecha: ragdoll mejorado. Mismos cinco personajes en ambas columnas."
+  "note": "Tiempo real. Arriba: ragdoll actual. Abajo: ragdoll mejorado. Son dos tomas seguidas del mismo escenario con la cámara cerca de cada columna; los mismos cinco personajes en ambas."
  }
 ]

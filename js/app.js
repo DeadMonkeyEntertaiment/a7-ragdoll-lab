@@ -61,7 +61,7 @@ function scenario(s,rows){
   v.muted=true;v.loop=true;v.controls=true;v.playsInline=true;v.setAttribute("playsinline","");
   v.setAttribute("muted","");v.preload="none";
   if(s.poster)v.poster=s.poster;
-  v.setAttribute("aria-label",s.title+": izquierda actual, derecha mejorado");
+  v.setAttribute("aria-label",s.title+": arriba actual, abajo mejorado");
   v.dataset.src=s.video;v._s=s;
   st.appendChild(v);f.appendChild(st);
   if(s.note)f.appendChild(el("p","note",s.note));
