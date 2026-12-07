@@ -1,6 +1,322 @@
 [
-  {"sample":true,"scenario":"sample-collapse","metric":"Rebotes de articulación en topes","unit":"conteo","current":12.0,"enhanced":4.0,"lowerIsBetter":true},
-  {"sample":true,"scenario":"sample-collapse","metric":"Tiempo hasta reposo","unit":"s","current":4.1,"enhanced":3.2,"lowerIsBetter":true},
-  {"sample":true,"scenario":"sample-explosion","metric":"Deslizamiento en reposo","unit":"cm","current":35.0,"enhanced":20.0,"lowerIsBetter":true},
-  {"sample":true,"scenario":"sample-explosion","metric":"Giro de extremidades","unit":"rad/s","current":1.2,"enhanced":2.6,"lowerIsBetter":false}
+ {
+  "scenario": "collapse",
+  "metric": "Tiempo hasta reposo",
+  "unit": "s",
+  "current": 5.6,
+  "enhanced": 5.7,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "collapse",
+  "metric": "Velocidad máxima del codo",
+  "unit": "°/s",
+  "current": 665,
+  "enhanced": 677,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "collapse",
+  "metric": "Velocidad máxima de la rodilla",
+  "unit": "°/s",
+  "current": 537,
+  "enhanced": 484,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "collapse",
+  "metric": "Rebotes en topes de rodilla y codo",
+  "unit": "promedio por personaje",
+  "current": 6.1,
+  "enhanced": 6.7,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "collapse",
+  "metric": "Manos por encima de la cabeza",
+  "unit": "fracción de cuerpos",
+  "current": 0.2,
+  "enhanced": 0.0,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-head",
+  "metric": "Tiempo hasta reposo",
+  "unit": "s",
+  "current": 3.8,
+  "enhanced": 5.5,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-head",
+  "metric": "Velocidad máxima del codo",
+  "unit": "°/s",
+  "current": 1557,
+  "enhanced": 967,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-head",
+  "metric": "Velocidad máxima de la rodilla",
+  "unit": "°/s",
+  "current": 460,
+  "enhanced": 529,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-head",
+  "metric": "Rebotes en topes de rodilla y codo",
+  "unit": "promedio por personaje",
+  "current": 3.7,
+  "enhanced": 4.9,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-head",
+  "metric": "Manos por encima de la cabeza",
+  "unit": "fracción de cuerpos",
+  "current": 0.0,
+  "enhanced": 0.0,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-shoulder",
+  "metric": "Tiempo hasta reposo",
+  "unit": "s",
+  "current": 5.4,
+  "enhanced": 6.0,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-shoulder",
+  "metric": "Velocidad máxima del codo",
+  "unit": "°/s",
+  "current": 1108,
+  "enhanced": 1146,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-shoulder",
+  "metric": "Velocidad máxima de la rodilla",
+  "unit": "°/s",
+  "current": 517,
+  "enhanced": 541,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-shoulder",
+  "metric": "Rebotes en topes de rodilla y codo",
+  "unit": "promedio por personaje",
+  "current": 8.5,
+  "enhanced": 5.3,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-shoulder",
+  "metric": "Manos por encima de la cabeza",
+  "unit": "fracción de cuerpos",
+  "current": 0.0,
+  "enhanced": 0.0,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-knee",
+  "metric": "Tiempo hasta reposo",
+  "unit": "s",
+  "current": 3.9,
+  "enhanced": 5.1,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-knee",
+  "metric": "Velocidad máxima del codo",
+  "unit": "°/s",
+  "current": 1023,
+  "enhanced": 891,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-knee",
+  "metric": "Velocidad máxima de la rodilla",
+  "unit": "°/s",
+  "current": 489,
+  "enhanced": 506,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-knee",
+  "metric": "Rebotes en topes de rodilla y codo",
+  "unit": "promedio por personaje",
+  "current": 5.3,
+  "enhanced": 6.1,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-knee",
+  "metric": "Manos por encima de la cabeza",
+  "unit": "fracción de cuerpos",
+  "current": 0.0,
+  "enhanced": 0.6,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-back",
+  "metric": "Tiempo hasta reposo",
+  "unit": "s",
+  "current": 4.6,
+  "enhanced": 4.7,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-back",
+  "metric": "Velocidad máxima del codo",
+  "unit": "°/s",
+  "current": 974,
+  "enhanced": 964,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-back",
+  "metric": "Velocidad máxima de la rodilla",
+  "unit": "°/s",
+  "current": 708,
+  "enhanced": 488,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-back",
+  "metric": "Rebotes en topes de rodilla y codo",
+  "unit": "promedio por personaje",
+  "current": 6.1,
+  "enhanced": 5.9,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "bullet-back",
+  "metric": "Manos por encima de la cabeza",
+  "unit": "fracción de cuerpos",
+  "current": 0.0,
+  "enhanced": 0.0,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "explosion",
+  "metric": "Tiempo hasta reposo",
+  "unit": "s",
+  "current": 3.0,
+  "enhanced": 4.1,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "explosion",
+  "metric": "Velocidad máxima del codo",
+  "unit": "°/s",
+  "current": 935,
+  "enhanced": 785,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "explosion",
+  "metric": "Velocidad máxima de la rodilla",
+  "unit": "°/s",
+  "current": 642,
+  "enhanced": 810,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "explosion",
+  "metric": "Rebotes en topes de rodilla y codo",
+  "unit": "promedio por personaje",
+  "current": 4.6,
+  "enhanced": 5.9,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "explosion",
+  "metric": "Manos por encima de la cabeza",
+  "unit": "fracción de cuerpos",
+  "current": 0.8,
+  "enhanced": 0.73,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "stairs",
+  "metric": "Tiempo hasta reposo",
+  "unit": "s",
+  "current": 5.8,
+  "enhanced": 5.6,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "stairs",
+  "metric": "Velocidad máxima del codo",
+  "unit": "°/s",
+  "current": 837,
+  "enhanced": 742,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "stairs",
+  "metric": "Velocidad máxima de la rodilla",
+  "unit": "°/s",
+  "current": 631,
+  "enhanced": 661,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "stairs",
+  "metric": "Rebotes en topes de rodilla y codo",
+  "unit": "promedio por personaje",
+  "current": 8.5,
+  "enhanced": 8.2,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "stairs",
+  "metric": "Manos por encima de la cabeza",
+  "unit": "fracción de cuerpos",
+  "current": 0.33,
+  "enhanced": 0.73,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "zero-gravity",
+  "metric": "Tiempo hasta reposo",
+  "unit": "s",
+  "current": 1.5,
+  "enhanced": 6.0,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "zero-gravity",
+  "metric": "Velocidad máxima del codo",
+  "unit": "°/s",
+  "current": 10,
+  "enhanced": 78,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "zero-gravity",
+  "metric": "Velocidad máxima de la rodilla",
+  "unit": "°/s",
+  "current": 27,
+  "enhanced": 102,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "zero-gravity",
+  "metric": "Rebotes en topes de rodilla y codo",
+  "unit": "promedio por personaje",
+  "current": 0.0,
+  "enhanced": 0.0,
+  "lowerIsBetter": true
+ },
+ {
+  "scenario": "zero-gravity",
+  "metric": "Manos por encima de la cabeza",
+  "unit": "fracción de cuerpos",
+  "current": 0.2,
+  "enhanced": 0.0,
+  "lowerIsBetter": true
+ }
 ]

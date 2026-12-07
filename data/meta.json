@@ -1,9 +1,22 @@
 {
-  "sample": true,
-  "date": "2026-12-07",
-  "branch": "experimental/enhanced-ragdoll",
-  "commit": "1821ffe03",
-  "characters": ["Personaje de muestra"],
-  "summary": "Texto de muestra. Compara el ragdoll de muerte actual con la versión mejorada en los mismos escenarios, con el mismo personaje y las mismas condiciones. Los valores de la tabla son promedios sobre varias corridas.",
-  "knownIssues": ["Ejemplo de problema conocido: pendiente de completar con los reales."]
+ "date": "2026-12-07",
+ "branch": "experimental/enhanced-ragdoll",
+ "commit": "8a930ca75",
+ "characters": [
+  "Operador",
+  "Enemigo A (Crimen_01)",
+  "Enemigo B (Crimen_02)",
+  "Rehén",
+  "Mannequin"
+ ],
+ "summary": "El ragdoll mejorado está implementado y se activa con un interruptor en Project Settings (Ragdoll Settings). Al morir ajusta las articulaciones del ragdoll: topes blandos, una tensión débil hacia una postura neutra y un giro de extremidades en explosiones. Baja la velocidad máxima del codo en la bala en la cabeza, la bala en la rodilla, la explosión y la escalera, y la de la rodilla en el colapso y la bala en la espalda (esta última está pendiente de volver a medir, ver abajo). No es mejor en todo: tarda más en quedar en reposo, rebota más en los topes en la mayoría de los escenarios y deja las manos por encima de la cabeza más a menudo en la bala en la rodilla y en la escalera. Las cifras son promedios de 3 corridas con 5 personajes; la variación entre corridas es de alrededor del 20%.",
+ "knownIssues": [
+  "Manos por encima de la cabeza: peor en la bala en la rodilla (0 a 0,60) y en la escalera (0,33 a 0,73).",
+  "Tiempo hasta reposo más largo en casi todos los escenarios, y más rebotes en topes en la mayoría.",
+  "La velocidad de la rodilla puede estar medida sobre la restricción equivocada (la que une pelvis y pantorrilla en PA_Mannequin) y hay que volver a medirla.",
+  "El physics asset del rehén es escaso (pocos cuerpos, cápsulas gruesas, sin antebrazos): a veces da posturas raras y su codo mide 0.",
+  "No se probó en multijugador; la muerte se resuelve en el servidor como antes.",
+  "La técnica 4 del video (ragdoll activo con equilibrio propio y \"fatal nudges\") no está hecha.",
+  "En gravedad cero la columna mejorada nunca llega al umbral de reposo: va derivando hacia la postura neutra."
+ ]
 }
