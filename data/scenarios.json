@@ -85,6 +85,6 @@
   "description": "Dos enemigos reales (B_A7Enemy) muertos por la vía de daño normal del juego: primero con el interruptor apagado, después encendido.",
   "video": "media/in-game.mp4",
   "poster": "media/in-game.jpg",
-  "note": "Tiempo real, una toma detrás de otra. Son dos enemigos distintos en dos habitaciones distintas, con el mismo impacto (bala de frente en el pecho, 3000 kg·cm/s). Cámara de prueba fija; el sistema de visión del juego se forzó a mostrar al enemigo."
+  "note": "Tiempo real, una toma detrás de otra. Son dos enemigos distintos en dos habitaciones distintas, con el mismo impacto (bala de frente en el pecho, 3000 kg·cm/s). Cámara de prueba fija; el sistema de visión del juego se forzó a mostrar al enemigo. Grabado con el código del commit 93981719b (el mismo comportamiento que el resto de la página)."
  }
 ]
