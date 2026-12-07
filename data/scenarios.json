@@ -1,0 +1,4 @@
+[
+  {"id":"sample-collapse","sample":true,"title":"Colapso (muestra)","description":"Muestra: el personaje cae sin impacto externo.","video":"media/sample-collapse.mp4","poster":"media/sample-collapse.jpg","note":"Entrada de ejemplo; reemplazar con la captura real."},
+  {"id":"sample-explosion","sample":true,"title":"Explosión (muestra)","description":"Muestra: onda expansiva cerca del personaje.","video":"media/sample-explosion.mp4","poster":"media/sample-explosion.jpg","note":"Entrada de ejemplo; reemplazar con la captura real."}
+]

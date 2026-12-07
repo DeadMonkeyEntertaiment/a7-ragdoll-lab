@@ -1,0 +1,6 @@
+[
+  {"sample":true,"scenario":"sample-collapse","metric":"Rebotes de articulación en topes","unit":"conteo","current":12.0,"enhanced":4.0,"lowerIsBetter":true},
+  {"sample":true,"scenario":"sample-collapse","metric":"Tiempo hasta reposo","unit":"s","current":4.1,"enhanced":3.2,"lowerIsBetter":true},
+  {"sample":true,"scenario":"sample-explosion","metric":"Deslizamiento en reposo","unit":"cm","current":35.0,"enhanced":20.0,"lowerIsBetter":true},
+  {"sample":true,"scenario":"sample-explosion","metric":"Giro de extremidades","unit":"rad/s","current":1.2,"enhanced":2.6,"lowerIsBetter":false}
+]

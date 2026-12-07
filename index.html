@@ -1,5 +1,33 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ragdoll Lab</title>
-<style>body{font-family:system-ui,sans-serif;background:#111;color:#ddd;display:grid;place-items:center;min-height:100vh;margin:0}</style>
-</head><body><main><h1>Ragdoll Lab</h1><p>Placeholder. Comparison videos coming soon.</p></main></body></html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aurora 7 - Ragdoll de muerte: actual vs. mejorado</title>
+<meta name="description" content="Comparación del ragdoll de muerte actual de Aurora 7 con la versión mejorada.">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<header class="top"><div class="wrap">
+  <p class="eyebrow">Aurora 7 / Ragdoll Lab</p>
+  <h1>Ragdoll de muerte: actual vs. mejorado</h1>
+  <p id="summary" class="lead">Cargando...</p>
+  <p id="sample-banner" class="banner" hidden>Esta página muestra datos de muestra. Los videos y métricas reales todavía no se cargaron.</p>
+</div></header>
+<main class="wrap">
+<section id="changes"><h2>Qué cambia</h2>
+<div class="cards">
+ <article><h3>Límites blandos</h3><p>Antes, una articulación giraba libre hasta chocar con un tope rígido y rebotaba. Ahora la resistencia aumenta al acercarse al límite, como un músculo que se estira, y el movimiento frena de forma gradual.</p></article>
+ <article><h3>Tensión pasiva hacia la postura neutra</h3><p>Cada articulación recibe una fuerza suave hacia su posición de reposo, incluso con el personaje inconsciente. Es lo bastante leve para no vencer a la gravedad, pero evita poses finales con brazos y piernas torcidos.</p></article>
+ <article><h3>Impulso rotacional en extremidades</h3><p>Cuando un disparo o una explosión golpea al cuerpo, también se da un giro a brazos y piernas según la fuerza del impacto. Así las extremidades reaccionan en vez de quedar rígidas detrás del torso.</p></article>
+</div></section>
+<section id="scenarios"><h2>Escenarios</h2>
+<p class="hint">Cada video muestra el mismo escenario en paralelo: a la izquierda el ragdoll actual, a la derecha el mejorado.</p>
+<div id="scenario-list"></div></section>
+<section id="all-metrics"><h2>Métricas completas</h2>
+<p class="hint">Promedio sobre varias corridas. Se marca el lado mejor de cada fila.</p>
+<div id="metrics-table" class="tablewrap"></div></section>
+<section id="issues" class="issues"><h2>Qué falta / problemas conocidos</h2><ul id="issue-list"></ul></section>
+<section id="howto"><h2>Cómo probarlo</h2>
+<ol><li>Abrir el mapa <code>L_RagdollLab</code> en el editor.</li><li>Presionar Play. Los escenarios se repiten en bucle.</li><li>El interruptor está en Project Settings &gt; Ragdoll Settings &gt; <code>bUseEnhancedRagdoll</code>.</li></ol></section>
+</main>
+<footer class="wrap"><p id="foot"></p></footer>
+<script src="js/app.js"></script>
+</body></html>

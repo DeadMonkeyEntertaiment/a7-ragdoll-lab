@@ -1,0 +1,9 @@
+{
+  "sample": true,
+  "date": "2026-12-07",
+  "branch": "experimental/enhanced-ragdoll",
+  "commit": "1821ffe03",
+  "characters": ["Personaje de muestra"],
+  "summary": "Texto de muestra. Compara el ragdoll de muerte actual con la versión mejorada en los mismos escenarios, con el mismo personaje y las mismas condiciones. Los valores de la tabla son promedios sobre varias corridas.",
+  "knownIssues": ["Ejemplo de problema conocido: pendiente de completar con los reales."]
+}
