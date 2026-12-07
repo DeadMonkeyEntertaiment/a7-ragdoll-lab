@@ -78,5 +78,13 @@
   "video": "media/zero-gravity.mp4",
   "poster": "media/zero-gravity.jpg",
   "note": "Tiempo real. Arriba: ragdoll actual. Abajo: ragdoll mejorado. Son dos tomas seguidas del mismo escenario con la cámara cerca de cada columna; los mismos cinco personajes en ambas."
+ },
+ {
+  "id": "in-game",
+  "title": "En el juego (DubaiClassic)",
+  "description": "Dos enemigos reales (B_A7Enemy) muertos por la vía de daño normal del juego: primero con el interruptor apagado, después encendido.",
+  "video": "media/in-game.mp4",
+  "poster": "media/in-game.jpg",
+  "note": "Tiempo real, una toma detrás de otra. Son dos enemigos distintos en dos habitaciones distintas, con el mismo impacto (bala en la espalda alta, 3000 kg·cm/s, desde el frente). Cámara de prueba fija; el sistema de visión del juego se forzó a mostrar al enemigo."
  }
 ]
